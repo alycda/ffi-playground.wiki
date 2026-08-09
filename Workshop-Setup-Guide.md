@@ -40,8 +40,8 @@ any prior FFI experience — that part is the workshop's job.
 ## 2. Clone and self-check
 
 ```bash
-git clone <REPO_URL_TBD>
-cd <REPO_NAME_TBD>
+git clone https://github.com/alycda/ffi-playground
+cd ffi-playground
 ./scripts/self-check.sh
 ```
 
