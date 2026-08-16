@@ -1,0 +1,14 @@
+- Nix
+- Docker
+- devcontainer
+- direnv
+- JJ
+- Presenterm
+- Bacon
+- Just
+- mdBook
+- cheat
+- UniFFI
+- cbindgen
+- tmux
+- asciinema
