@@ -3,6 +3,7 @@
 - devcontainer
 - direnv
 - JJ
+- sem
 - Presenterm
 - Bacon
 - Just
